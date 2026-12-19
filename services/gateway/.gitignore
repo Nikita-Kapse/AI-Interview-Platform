@@ -1,0 +1,7 @@
+.env
+interview-platform-b7da1-firebase-adminsdk-fbsvc-e04c7d3a30.json
+src/config/google-credentials.json
+src/config/*.json
+node_modules
+dist
+build

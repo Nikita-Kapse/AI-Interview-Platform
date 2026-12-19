@@ -1,0 +1,30 @@
+{
+    "name": "gateway",
+    "version": "1.0.0",
+    "description": "Gateway service for microservice architecture",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "node src/index.js",
+        "dev": "nodemon src/index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "dependencies": {
+        "@google/generative-ai": "^0.24.1",
+        "axios": "^1.13.5",
+        "cors": "^2.8.6",
+        "dotenv": "^17.2.4",
+        "express": "^4.18.2",
+        "firebase-admin": "^13.6.1",
+        "mongoose": "^9.1.6",
+        "multer": "^2.1.1",
+        "pdf-parse": "^1.1.1"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.1"
+    }
+}
